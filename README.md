@@ -4,6 +4,9 @@
 
 I build full-stack web applications with a focus on practical problem-solving, secure APIs, responsive interfaces and maintainable code. My interests include backend engineering, service reliability, and building software that is easy to test and understand.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saudip%20Jana-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saudipjana)
+[![GitHub](https://img.shields.io/badge/GitHub-SaudipJana-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SaudipJana)
+
 ## Technical toolkit
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
